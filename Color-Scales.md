@@ -74,6 +74,7 @@ The **chroma.limits()** function currently supports four types of scales. The de
 		colors: ['#F7E1C5', '#6A000B'],
 		limits: chroma.limits(data, 'k-means', 5)
 	})
+
 ![k-means clustering scale](https://github.com/gka/chroma.js/raw/master/demo/kmeans-csl.png)
 
 ### Complex color scales
