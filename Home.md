@@ -1,3 +1,3 @@
-* [Working with Colors](https://github.com/gka/chroma.js/wiki/Colors)
-* [Working with Color Scales](https://github.com/gka/chroma.js/wiki/Color-Scales)
-* [Supported Color Spaces](https://github.com/gka/chroma.js/wiki/Color-Spaces)
+* [Which color spaces are supported?](https://github.com/gka/chroma.js/wiki/Color-Spaces)
+* [How to work with colors](https://github.com/gka/chroma.js/wiki/Colors)
+* [How to work with color scales](https://github.com/gka/chroma.js/wiki/Color-Scales)
