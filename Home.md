@@ -1,1 +1,1 @@
-Welcome to the chroma.js wiki!
+See how to work with [color scales](https://github.com/gka/chroma.js/wiki/Color-Scales) in chroma.js.
