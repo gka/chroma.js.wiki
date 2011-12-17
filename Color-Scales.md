@@ -39,7 +39,7 @@ In most cases your data is not in the range of [0..1], so you want to tell the c
 	})
 	scale.getColor(2040)
 	
-You can use the *limits* parameter to convert the continuous scale into a scale with disctinct classes. In the next example you see a color scale with five equal interval casses:
+You can use the *limits* parameter to convert the continuous scale into a scale with a distinct number of classes. In the next example you see a color scale with five equal interval casses:
 
 	scale = new chroma.ColorScale(
 		colors: ['#F7E1C5', '#6A000B'],
