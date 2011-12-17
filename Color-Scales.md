@@ -3,6 +3,7 @@
 Chroma.js comes with support for color scales which aims to simplify the mapping of data values to colors. 
 
 It supports:
+
 * color interpolation in different color spaces
 * classification systems (e.g. quantiles) for 
 * highly customizable multi-color gradients
