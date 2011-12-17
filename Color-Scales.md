@@ -31,7 +31,7 @@ Using the *mode* option you can determine the color space, in which the colors s
 
 ### Data specific color scales
 
-But since usually your data is not in the range of [0..1] you want to tell the color scale a bit about your data. In the next example, we pass the minimum and maximum value through the *limits* parameter:
+In most cases your data is not in the range of [0..1], so you want to tell the color scale a bit about your data. In the next example, we pass the minimum and maximum value through the *limits* parameter:
 
 	scale = new chroma.ColorScale(
 		colors: ['#F7E1C5', '#6A000B'],
