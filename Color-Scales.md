@@ -8,7 +8,7 @@ It supports:
 * different classification systems (e.g. quantiles) 
 * highly customizable multi-color gradients
 
-### Most simple mode
+### Simple usage
 
 In the simplest case, you would just pass two *colors*. You can pick colors from your scale using *getColor(value)*. The value range is 0 to 1.
 
