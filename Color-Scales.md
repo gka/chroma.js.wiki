@@ -31,13 +31,12 @@ Using the *mode* option you can determine the color space, in which the colors s
 
 ### Data specific color scales
 
-In most cases your data is not in the range of [0..1], so you want to tell the color scale a bit about your data. In the next example, we pass the minimum and maximum value through the *limits* parameter:
+In most cases your data is not in the range of [0..1], so you want to tell the color scale a bit about your data. In the next example, we pass the minimum and maximum value through the *limits* parameter. You can now pick colors for values within your data range.
 
 	scale = new chroma.ColorScale(
 		colors: ['#F7E1C5', '#6A000B'],
 		limits: [0, 10000]
 	})
-	// now you can get colors in your data range
 	scale.getColor(2040)
 	
 You can use the *limits* parameter to convert the continuous scale into a scale with disctinct classes. In the next example you see a color scale with five equal interval casses:
