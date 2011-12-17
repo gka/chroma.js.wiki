@@ -10,17 +10,16 @@ It supports:
 
 ### Simple mode
 
-In the simplest case, you would just pass two *colors*:
+In the simplest case, you would just pass two *colors*. You can pick colors of that scale using *getColor(value)*. In this simplest mode, the value range is 0 to 1.
 
 	scale = new chroma.ColorScale(
 		colors: ['#F7E1C5', '#6A000B']
 	})
-	// all colors between 0 and 1
 	scale.getColor(0.23)
 
 ![Simple scale](https://github.com/gka/chroma.js/raw/master/demo/cont-hsv.png)
 
-You can determine the color space, in which the colors should be interpolated using the *mode* option. The default mode is *hsv*. The following example would interpolate in **C**hroma **S**aturation **L**ightness space:
+Using the *mode* option you can determine the color space, in which the colors should be interpolated. The default mode is *hsv*. The following example would interpolate in **C**hroma **S**aturation **L**ightness color space. If you want to know more about the CSL color space, I recommend [reading this](http://vis4.net/blog/posts/avoid-equidistant-hsv-colors).
 
 	scale = new chroma.ColorScale(
 		colors: ['#F7E1C5', '#6A000B'],
