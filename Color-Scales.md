@@ -63,8 +63,17 @@ The **chroma.limits()** function currently supports four types of scales. The de
 * *k-means*: The **k-means clustering** system creates classes of values such that the sum of the squared distance from each value to the center of its respective class is minimized.
 * *continuous*: Equivalent to choosing equal intervals and increasing the number of classes to infinity. Would just return [min, max]
 
+	scale = new chroma.ColorScale(
+		colors: ['#F7E1C5', '#6A000B'],
+		limits: chroma.limits(data, 'quant', 5)
+	})
+
 ![Quantiles scale](https://github.com/gka/chroma.js/raw/master/demo/quant-csl.png)
 
+	scale = new chroma.ColorScale(
+		colors: ['#F7E1C5', '#6A000B'],
+		limits: chroma.limits(data, 'k-means', 5)
+	})
 ![k-means clustering scale](https://github.com/gka/chroma.js/raw/master/demo/kmeans-csl.png)
 
 ### Complex color scales
