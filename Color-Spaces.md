@@ -18,3 +18,4 @@ Chroma.js supports the following color spaces: *rgb*, *hsv*, *hsl*, *hsi*, *lab*
 ### Chroma Saturation Lightness (csl)
 [![CSL](https://github.com/gka/chroma.js/raw/master/demo/csl.png)](http://vis4.net/labs/colorvis/embed.html?m=csl)
 
+If you want to know more about the CSL color space, I recommend reading [how to avoid equidistant HSV colors](http://vis4.net/blog/posts/avoid-equidistant-hsv-colors).
