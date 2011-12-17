@@ -56,13 +56,7 @@ Chroma.js comes with a handy utility function that helps you to fill in the *lim
 		limits: chroma.limits(data, 'equal', 5)
 	})
 
-The **chroma.limits()** function currently supports four types of scales. The descriptions written by [Gabriel Flor](http://gabrielflor.it/)
-
-* *equal*: In the **equal intervals** classification system, the entire range of values is divided equally into the desired number of intervals. 
-* *quantiles*: In the **quantiles** system, each class is of equal size - each class has the same number of values.
-* *k-means*: The **k-means clustering** system creates classes of values such that the sum of the squared distance from each value to the center of its respective class is minimized.
-* *continuous*: Equivalent to choosing equal intervals and increasing the number of classes to infinity. Would just return [min, max]
-
+The **chroma.limits()** function currently supports four types of scales: *continuous*, *equal*, *quant*, *k-means*. 
 
 	scale = new chroma.ColorScale(
 		colors: ['#F7E1C5', '#6A000B'],
@@ -77,6 +71,13 @@ The **chroma.limits()** function currently supports four types of scales. The de
 	})
 
 ![k-means clustering scale](https://github.com/gka/chroma.js/raw/master/demo/kmeans-csl.png)
+
+The descriptions are written by [Gabriel Flor](http://gabrielflor.it/):
+
+* *equal*: In the **equal intervals** classification system, the entire range of values is divided equally into the desired number of intervals. 
+* *quantiles*: In the **quantiles** system, each class is of equal size - each class has the same number of values.
+* *k-means*: The **k-means clustering** system creates classes of values such that the sum of the squared distance from each value to the center of its respective class is minimized.
+* *continuous*: Equivalent to choosing equal intervals and increasing the number of classes to infinity. Would just return [min, max]
 
 ### Complex color scales
 
