@@ -8,9 +8,9 @@ It supports:
 * classification systems (e.g. quantiles) for 
 * highly customizable multi-color gradients
 
-### Simple mode
+### Most simple mode
 
-In the simplest case, you would just pass two *colors*. You can pick colors of that scale using *getColor(value)*. In this simplest mode, the value range is 0 to 1.
+In the simplest case, you would just pass two *colors*. You can pick colors from your scale using *getColor(value)*. The value range is 0 to 1.
 
 	scale = new chroma.ColorScale(
 		colors: ['#F7E1C5', '#6A000B']
@@ -29,7 +29,7 @@ Using the *mode* option you can determine the color space, in which the colors s
 ![CSL scale](https://github.com/gka/chroma.js/raw/master/demo/cont-csl.png)
 
 
-### Data specific color scales
+### Data-specific color scales
 
 In most cases your data is not in the range of [0..1], so you want to tell the color scale a bit about your data. In the next example, we pass the minimum and maximum value through the *limits* parameter. You can now pick colors for values within your data range.
 
