@@ -1,4 +1,3 @@
-
 ### Creating instances
 
 Short API:
@@ -15,7 +14,8 @@ Long API:
 	col = new chroma.Color(255,128,10,'rgb');
 	col = new chroma.Color(120,1,.5,'hsv');
 
-	
+[Which color spaces are supported?](https://github.com/gka/chroma.js/wiki/Color-Spaces)	
+
 ### Conversion into different color spaces
 Regardless of how you instanciated the color, you can convert 
 
