@@ -11,11 +11,16 @@ The **named colors** are taken from [Grapefruit](http://code.google.com/p/grapef
         colors: ['wheat', 'maroon']
     });
 
+![wheat maroon gradient](https://github.com/gka/chroma.js/raw/master/demo/wheatmaroon.png)
+
 The **color scales** are taken from [ColorBrewer](http://colorbrewer2.com/), a lovely collection of hand-picked color scales. Note that, depending on how you configure the color scale, eventually colors will be interpolated.
 
     new chroma.ColorScale({
-        colors: chroma.brewer.Blues
+        colors: chroma.brewer.RdYlBu
+        limits: chroma.limits(data, 'equal', 11)
     });
+
+![RdYlBl](https://github.com/gka/chroma.js/raw/master/demo/rdylbu.png)
 
 
 Here's a view of all included colors and color scales:
