@@ -3,7 +3,7 @@ Chroma.js now includes a set of named colors and color scales. To include them y
     <script src="chroma.min.js"></script>
     <script src="chroma.colors.js"></script>
 
-The **named colors** are taken from [Grapefruit](http://code.google.com/p/grapefruit/), a great Python library for color manipulations. Besides accessing them directly you can basically use the named colors instead of the hexadecimal strings:
+The **named colors** are defined by the W3C as [X11 Colors](http://www.w3.org/TR/css3-color/#svg-color). Besides accessing them directly you can basically use the named colors instead of the hexadecimal strings:
 
     chroma.colors.azure  // "#f0ffff"
     new chroma.Color('azure').hex() // "#f0ffff"
