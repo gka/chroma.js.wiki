@@ -56,7 +56,7 @@ Chroma.js comes with a handy utility function that helps you to fill in the *lim
 		limits: chroma.limits(data, 'equal', 5)
 	})
 
-The **chroma.limits()** function currently supports four types of scales: *continuous*, *equal*, *quant*, *k-means*. 
+The **chroma.limits()** function currently supports four types of scales: *continuous*, *equal*, *quantiles*, *k-means*. For the type parameter, it's enough to pass the first letter *c*,*e*,*q*,*k*. 
 
 	scale = new chroma.ColorScale(
 		colors: ['#F7E1C5', '#6A000B'],
