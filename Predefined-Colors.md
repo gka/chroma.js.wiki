@@ -18,6 +18,8 @@ new chroma.ColorScale({
 The **color scales** are taken from [ColorBrewer](http://colorbrewer2.com/), a lovely collection of hand-picked color scales. Note that, depending on how you configure the color scale, eventually colors will be interpolated.
 
 ```javascript
+chrome.brewer.YlGn[1] // #f7fcb9
+
 new chroma.ColorScale({
     colors: chroma.brewer.RdYlBu
     limits: chroma.limits(data, 'equal', 11)
