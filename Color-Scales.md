@@ -8,7 +8,7 @@ It supports:
 * different classification systems (e.g. quantiles) 
 * highly customizable multi-color gradients
 
-### Simple usage
+## Simple usage
 
 In the simplest case, you would just pass two *colors*. You can pick colors from your scale using *getColor(value)*. The value range is 0 to 1.
 
@@ -29,7 +29,7 @@ Using the *mode* option you can set the color space, in which the colors should 
 ![CSL scale](https://github.com/gka/chroma.js/raw/master/demo/cont-csl.png)
 
 
-### Data-specific color scales
+## Data-specific color scales
 
 In most cases your data is not in the range of [0..1], so you want to tell the color scale a bit about your data. In the next example, we pass the minimum and maximum value through the *limits* parameter. You can now pick colors for values within your data range.
 
@@ -47,8 +47,10 @@ You can use the *limits* parameter to convert the continuous scale into a scale 
 	})
 
 ![Equal interval scale](https://github.com/gka/chroma.js/raw/master/demo/equal-csl.png)
+
+### Auto-generated limits
 	
-Chroma.js comes with a handy utility function that helps you to fill in the *limits* array. For instance, the following would create the same color scale as in the last example:
+Chroma.js comes with a handy utility function **chroma.limits()** that helps you to fill in the limits array. For instance, the following would create the same five-class equidistant color scale as in the last example:
 
 	data = [1194, 0, 9617, 10000, 4273, ...] 
 	scale = new chroma.ColorScale(
@@ -56,7 +58,9 @@ Chroma.js comes with a handy utility function that helps you to fill in the *lim
 		limits: chroma.limits(data, 'equal', 5)
 	})
 
-The **chroma.limits()** function currently supports four types of scales: *continuous*, *equal*, *quantiles*, *k-means*. For the type parameter, it's enough to pass the first letter *c*,*e*,*q*,*k*. 
+The data object/array must be passed in the first parameter. 
+
+The **limits()** function currently supports four types of scales: *continuous*, *equal*, *quantiles*, *k-means*. For the type parameter, it's enough to pass the first letter *c*,*e*,*q*,*k*. 
 
 	scale = new chroma.ColorScale(
 		colors: ['#F7E1C5', '#6A000B'],
@@ -79,7 +83,8 @@ The descriptions are written by [Gabriel Flor](http://gabrielflor.it/):
 * *k-means*: The **k-means clustering** system creates classes of values such that the sum of the squared distance from each value to the center of its respective class is minimized.
 * *continuous*: Equivalent to choosing equal intervals and increasing the number of classes to infinity. Would just return [min, max]
 
-### Complex color scales
+
+## Complex color scales
 
 The following example creates the "hot" scale which goes from black to red to yellow to white (taken from [Flare Visualization Toolkit](https://github.com/prefuse/Flare/blob/master/flare/src/flare/util/palette/ColorPalette.as#L117)).
 
