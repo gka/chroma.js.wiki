@@ -7,7 +7,7 @@ Short API:
 	col = chroma.hsl(120,1,.5);
 	col = chroma.hsv(120,1,1);
 	col = chroma.lab(.8,.7,-.4);
-	col = chroma.csl(120,1,1);
+	col = chroma.hcl(120,1,1);
 
 Long API:
 
@@ -24,7 +24,7 @@ Regardless of how you instanciated the color, you can convert
  	col.hsv() // [0,1,1]
 	col.hsl() // [0,1,.5]
 	col.lab() // ...
-	col.cls() // ..
+	col.hcl() // ..
 
 ### Interpolation between colors
 
