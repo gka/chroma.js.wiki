@@ -1,4 +1,4 @@
-Chroma.js supports the following color spaces: *rgb*, *hsv*, *hsl*, *hsi*, *lab* and *csl*. Click on the images to interactively explore the color spaces.
+Chroma.js supports the following color spaces: *rgb*, *hsv*, *hsl*, *hsi*, *lab* and *hcl*. Click on the images to interactively explore the color spaces.
 
 ### Red Green Blue (rgb)
 [![RGB](https://github.com/gka/chroma.js/raw/master/demo/rgb.png)](http://vis4.net/labs/colorvis/embed.html?m=rgb)
@@ -15,7 +15,8 @@ Chroma.js supports the following color spaces: *rgb*, *hsv*, *hsl*, *hsi*, *lab*
 ### CIE L*a*b* (lab)
 [![LAB](https://github.com/gka/chroma.js/raw/master/demo/lab.png)](http://vis4.net/labs/colorvis/embed.html?m=lab)
 
-### Chroma Saturation Lightness (csl)
-[![CSL](https://github.com/gka/chroma.js/raw/master/demo/csl.png)](http://vis4.net/labs/colorvis/embed.html?m=csl)
+### Hue Chroma Lightness (hcl) 
+[![HCL](https://github.com/gka/chroma.js/raw/master/demo/csl.png)](http://vis4.net/labs/colorvis/embed.html?m=csl)
 
-If you want to know more about the CSL color space, I recommend reading [how to avoid equidistant HSV colors](http://vis4.net/blog/posts/avoid-equidistant-hsv-colors).
+If you want to know more about the HCL color space, I recommend reading [how to avoid equidistant HSV colors](http://vis4.net/blog/posts/avoid-equidistant-hsv-colors).
+*Update*: the HCL color space (which I initially named CSL) is also known as [Munsell color system](http://en.wikipedia.org/wiki/Munsell_color_system). Thanks to Kelsey Higham for correcting me on this.
