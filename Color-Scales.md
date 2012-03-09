@@ -19,7 +19,7 @@ In the simplest case, you would just pass two *colors*. You can pick colors from
 
 ![Simple scale](https://github.com/gka/chroma.js/raw/master/demo/cont-hsv.png)
 
-Using the *mode* option you can set the color space, in which the colors should be interpolated. The default mode is *hsv*. The following example would interpolate in **H**ue **C**hrome **L**ightness color space. See all [supported color space](https://github.com/gka/chroma.js/wiki/Color-Spaces). 
+Using the *mode* option you can set the color space, in which the colors should be interpolated. The default mode is *hsv*. The following example would interpolate in **H**ue **C**hroma **L**ightness color space. See all [supported color space](https://github.com/gka/chroma.js/wiki/Color-Spaces). 
 
 	scale = new chroma.ColorScale(
 		colors: ['#F7E1C5', '#6A000B'],
