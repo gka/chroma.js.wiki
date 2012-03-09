@@ -76,7 +76,7 @@ The **limits()** function currently supports four types of scales: *continuous*,
 
 ![k-means clustering scale](https://github.com/gka/chroma.js/raw/master/demo/kmeans-csl.png)
 
-The descriptions are written by [Gabriel Flor](http://gabrielflor.it/):
+The descriptions are written by [Gabriel Florit](http://gabrielflor.it/blog-choropleth-classification-systems):
 
 * *equal*: In the **equal intervals** classification system, the entire range of values is divided equally into the desired number of intervals. 
 * *quantiles*: In the **quantiles** system, each class is of equal size - each class has the same number of values.
