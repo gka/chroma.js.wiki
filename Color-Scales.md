@@ -12,7 +12,7 @@ It supports:
 
 In the simplest case, you would just pass two *colors*. You can pick colors from your scale using *getColor(value)*. The value range is 0 to 1.
 
-	scale = new chroma.ColorScale(
+	scale = new chroma.ColorScale({
 		colors: ['#F7E1C5', '#6A000B']
 	})
 	scale.getColor(0.23)
