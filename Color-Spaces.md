@@ -16,7 +16,7 @@ Chroma.js supports the following color spaces: *rgb*, *hsv*, *hsl*, *hsi*, *lab*
 [![LAB](https://github.com/gka/chroma.js/raw/master/demo/lab.png)](http://vis4.net/labs/colorvis/embed.html?m=lab)
 
 ### Hue Chroma Lightness (hcl) 
-[![HCL](https://github.com/gka/chroma.js/raw/master/demo/csl.png)](http://vis4.net/labs/colorvis/embed.html?m=csl)
+[![HCL](https://github.com/gka/chroma.js/raw/master/demo/csl.png)](http://vis4.net/labs/colorvis/embed.html?m=hcl)
 
 If you want to know more about the HCL color space, I recommend reading [how to avoid equidistant HSV colors](http://vis4.net/blog/posts/avoid-equidistant-hsv-colors).
 *Update*: the HCL color space (which I initially named CSL) is also known as [Munsell color system](http://en.wikipedia.org/wiki/Munsell_color_system). Thanks to Kelsey Higham for correcting me on this.
