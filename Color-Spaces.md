@@ -12,7 +12,7 @@ Chroma.js supports the following color spaces: *rgb*, *hsv*, *hsl*, *hsi*, *lab*
 ### Hue Saturation Intensity (hsi)
 [![HSV](https://github.com/gka/chroma.js/raw/master/demo/hsi.png)](http://vis4.net/labs/colorvis/embed.html?m=hsi)
 
-### CIE L*a*b* (lab)
+### CIE L\*a\*b\* (lab)
 [![LAB](https://github.com/gka/chroma.js/raw/master/demo/lab.png)](http://vis4.net/labs/colorvis/embed.html?m=lab)
 
 ### Hue Chroma Lightness (hcl) 
