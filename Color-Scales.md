@@ -21,7 +21,7 @@ In the simplest case, you would just pass two *colors*. You can pick colors from
 
 Using the *mode* option you can set the color space, in which the colors should be interpolated. The default mode is *hsv*. The following example would interpolate in **H**ue **C**hroma **L**ightness color space. See all [supported color space](https://github.com/gka/chroma.js/wiki/Color-Spaces). 
 
-	scale = new chroma.ColorScale(
+	scale = new chroma.ColorScale({
 		colors: ['#F7E1C5', '#6A000B'],
 		mode: 'hcl'
 	})
@@ -33,7 +33,7 @@ Using the *mode* option you can set the color space, in which the colors should 
 
 In most cases your data is not in the range of [0..1], so you want to tell the color scale a bit about your data. In the next example, we pass the minimum and maximum value through the *limits* parameter. You can now pick colors for values within your data range.
 
-	scale = new chroma.ColorScale(
+	scale = new chroma.ColorScale({
 		colors: ['#F7E1C5', '#6A000B'],
 		limits: [0, 10000]
 	})
@@ -41,7 +41,7 @@ In most cases your data is not in the range of [0..1], so you want to tell the c
 	
 You can use the *limits* parameter to convert the continuous scale into a scale with a distinct number of classes. In the next example you see a color scale with five equal interval casses:
 
-	scale = new chroma.ColorScale(
+	scale = new chroma.ColorScale({
 		colors: ['#F7E1C5', '#6A000B'],
 		limits: [0, 2000, 4000, 6000, 8000, 10000]
 	})
@@ -53,7 +53,7 @@ You can use the *limits* parameter to convert the continuous scale into a scale 
 Chroma.js comes with a handy utility function **chroma.limits()** that helps you to fill in the limits array. For instance, the following would create the same five-class equidistant color scale as in the last example:
 
 	data = [1194, 0, 9617, 10000, 4273, ...] 
-	scale = new chroma.ColorScale(
+	scale = new chroma.ColorScale({
 		colors: ['#F7E1C5', '#6A000B'],
 		limits: chroma.limits(data, 'equal', 5)
 	})
@@ -62,14 +62,14 @@ The data object/array must be passed in the first parameter.
 
 The **limits()** function currently supports four types of scales: *continuous*, *equal*, *quantiles*, *k-means*. For the type parameter, it's enough to pass the first letter *c*,*e*,*q*,*k*. 
 
-	scale = new chroma.ColorScale(
+	scale = new chroma.ColorScale({
 		colors: ['#F7E1C5', '#6A000B'],
 		limits: chroma.limits(data, 'quant', 5)
 	})
 
 ![Quantiles scale](https://github.com/gka/chroma.js/raw/master/demo/quant-csl.png)
 
-	scale = new chroma.ColorScale(
+	scale = new chroma.ColorScale({
 		colors: ['#F7E1C5', '#6A000B'],
 		limits: chroma.limits(data, 'k-means', 5)
 	})
