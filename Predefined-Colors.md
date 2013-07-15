@@ -7,10 +7,8 @@ The **named colors** are defined by the W3C as [X11 Colors](http://www.w3.org/TR
 
 ```javascript
 chroma.colors.azure  // "#f0ffff"
-new chroma.Color('azure').hex() // "#f0ffff"
-new chroma.ColorScale({
-    colors: ['wheat', 'maroon']
-});
+chroma.color('azure').hex() // "#f0ffff"
+chroma.scale(['wheat', 'maroon']);
 ```
 
 ![wheat maroon gradient](https://github.com/gka/chroma.js/raw/c17a9fcd3a6b58d9e5546d3936d07951e9b58c30/demo/wheatmaroon.png)
@@ -20,10 +18,7 @@ The **color scales** are taken from [ColorBrewer](http://colorbrewer2.com/), a l
 ```javascript
 chrome.brewer.YlGn[1] // #f7fcb9
 
-new chroma.ColorScale({
-    colors: chroma.brewer.RdYlBu
-    limits: chroma.limits(data, 'equal', 11)
-});
+chroma.scale('RdYlBu', chroma.limits(data, 'equal', 11));
 ```
 
 ![RdYlBl](https://github.com/gka/chroma.js/raw/c17a9fcd3a6b58d9e5546d3936d07951e9b58c30/demo/rdylbu.png)
