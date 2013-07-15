@@ -31,5 +31,4 @@ new chroma.ColorScale({
 
 Here's a view of all included colors and color scales:
 
-![named colors and colorbrewer scales](https://github.com/gka/chroma.js/c17a9fcd3a6b58d9e5546d3936d07951e9b58c30/master/demo/allcolors.png)
-
+![named colors and colorbrewer scales](https://raw.github.com/gka/chroma.js/c17a9fcd3a6b58d9e5546d3936d07951e9b58c30/demo/allcolors.png)
