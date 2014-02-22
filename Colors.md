@@ -7,12 +7,12 @@ Short API:
 	col = chroma.hsl(120,1,.5);
 	col = chroma.hsv(120,1,1);
 	col = chroma.lab(.8,.7,-.4);
-	col = chroma.hcl(120,1,1);
+	col = chroma.lch(120,1,1);
 
 Long API:
 
-	col = new chroma.Color(255,128,10,'rgb');
-	col = new chroma.Color(120,1,.5,'hsv');
+	col = new chroma.color(255,128,10,'rgb');
+	col = new chroma.color(120,1,.5,'hsv');
 
 [Which color spaces are supported?](https://github.com/gka/chroma.js/wiki/Color-Spaces)	
 
@@ -24,7 +24,7 @@ Regardless of how you instanciated the color, you can convert
  	col.hsv() // [0,1,1]
 	col.hsl() // [0,1,.5]
 	col.lab() // ...
-	col.hcl() // ..
+	col.lch() // ..
 
 ### Interpolation between colors
 
