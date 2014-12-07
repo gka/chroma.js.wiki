@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ **Predefined Colors**
+
 Chroma.js now includes a set of named colors and color scales. To include them you need to load the `chroma.colors.js` into your project.
 
     <script src="chroma.min.js"></script>
