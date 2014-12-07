@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ **Color Spaces**
+
 Chroma.js supports the following color spaces: *rgb*, *hsv*, *hsl*, *hsi*, *lab* and *hcl*. Click on the images to interactively explore the color spaces.
 
 ### Red Green Blue (rgb)
