@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ **Colors**
+
 ### Creating instances
 
 Short API:
