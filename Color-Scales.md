@@ -1,6 +1,6 @@
-# Color Scales
+> [Wiki](Home) ▸ **Color Scales**
 
-Chroma.js comes with support for color scales which aims to simplify the mapping of data values to colors. 
+**Chroma.js** comes with support for color scales which aims to simplify the mapping of data values to colors. 
 
 It supports:
 
@@ -10,88 +10,80 @@ It supports:
 
 ## Simple usage
 
-In the simplest case, you would just pass two *colors*. You can pick colors from your scale using *getColor(value)*. The value range is 0 to 1.
+In the simplest case, you would just pass two *colors* to chroma.js. You can pick colors from your scale by passing a value in the range of 0 to 1 to it:
 
-	scale = new chroma.ColorScale({
-		colors: ['#F7E1C5', '#6A000B']
-	})
-	scale.getColor(0.23)
+```javascript
+var scale = chroma.scale(['white', 'red']);
+scale(0.5).hex(); // #FF7F7F
+```
 
-![Simple scale](https://github.com/gka/chroma.js/raw/master/demo/cont-hsv.png)
+Specify in which color space the colors should be interpolated by setting the mode. Defaults to "rgb". You can use any of the following spaces:
 
-Using the *mode* option you can set the color space, in which the colors should be interpolated. The default mode is *hsv*. The following example would interpolate in **H**ue **C**hroma **L**ightness color space. See all [supported color space](https://github.com/gka/chroma.js/wiki/Color-Spaces). 
-
-	scale = new chroma.ColorScale({
-		colors: ['#F7E1C5', '#6A000B'],
-		mode: 'hcl'
-	})
-
-![CSL scale](https://github.com/gka/chroma.js/raw/master/demo/cont-csl.png)
+```javascript
+var scale = chroma.scale(['lightyellow', 'navy']);
+scale.mode('hsv')(0.5);  // #54C08A
+scale.mode('hsl')(0.5);  // #31FF98
+scale.mode('lab')(0.5);  // #967CB2
+scale.mode('lch')(0.5);  // #D26662
+```
 
 
 ## Data-specific color scales
 
-In most cases your data is not in the range of [0..1], so you want to tell the color scale a bit about your data. In the next example, we pass the minimum and maximum value through the *limits* parameter. You can now pick colors for values within your data range.
+In most cases your data is not in the range of [0..1], so you want to tell the color scale a bit about your data. 
 
-	scale = new chroma.ColorScale({
-		colors: ['#F7E1C5', '#6A000B'],
-		limits: [0, 10000]
-	})
-	scale.getColor(2040)
-	
-You can use the *limits* parameter to convert the continuous scale into a scale with a distinct number of classes. In the next example you see a color scale with five equal interval casses:
+You can specify the input range of your data (defaults to [0..1]).
 
-	scale = new chroma.ColorScale({
-		colors: ['#F7E1C5', '#6A000B'],
-		limits: [0, 2000, 4000, 6000, 8000, 10000]
-	})
+```javascript
+var scale = chroma.scale(['lightyellow', 'navy']).domain([0, 400]);
+scale(200);  // #7F7FB0
+```
 
-![Equal interval scale](https://github.com/gka/chroma.js/raw/master/demo/equal-csl.png)
+Instead of just passing the minimum and maximum values you can specify custom "stops". chroma.js would now return a distinct set of four different colors:
 
-### Auto-generated limits
-	
-Chroma.js comes with a handy utility function **chroma.limits()** that helps you to fill in the limits array. For instance, the following would create the same five-class equidistant color scale as in the last example:
+```javascript
+var scale = chroma.scale(['lightyellow', 'navy'])
+.domain([0, 100, 200, 300, 400]);
+scale(98);  // #7F7FB0
+scale(99);  // #7F7FB0
+scale(100);  // #AAAAC0
+scale(101);  // #AAAAC0
+```
 
-	data = [1194, 0, 9617, 10000, 4273, ...] 
-	scale = new chroma.ColorScale({
-		colors: ['#F7E1C5', '#6A000B'],
-		limits: chroma.limits(data, 'equal', 5)
-	})
+If you don't want to pick the stops by hand, you can auto-generate a set of *N* equidistant input classes:
 
-The data object/array must be passed in the first parameter. 
+```javascript
+chroma.scale(['#eee', '#900']).domain([0, 400], 7);
+```
 
-The **limits()** function currently supports four types of scales: *continuous*, *equal*, *quantiles*, *k-means*. For the type parameter, it's enough to pass the first letter *c*,*e*,*q*,*k*. 
+Don't like linear scales? How about logarithmic stops?
 
-	scale = new chroma.ColorScale({
-		colors: ['#F7E1C5', '#6A000B'],
-		limits: chroma.limits(data, 'quant', 5)
-	})
+```javascript
+chroma.scale(['#eee', '#900']).domain([1, 1000000], 7, 'log');
+```
 
-![Quantiles scale](https://github.com/gka/chroma.js/raw/master/demo/quant-csl.png)
+For more advanced techniques you need the actual dataset 
 
-	scale = new chroma.ColorScale({
-		colors: ['#F7E1C5', '#6A000B'],
-		limits: chroma.limits(data, 'k-means', 5)
-	})
+```javascript
+chroma.scale(['#eee', '#900']).domain(values, 5, 'quantiles');
+chroma.scale(['#eee', '#900']).domain(values, 5, 'k-means');
+```
 
-![k-means clustering scale](https://github.com/gka/chroma.js/raw/master/demo/kmeans-csl.png)
+Calling .domain() with no arguments will return the current domain.
 
-The descriptions are written by [Gabriel Florit](http://gabrielflor.it/blog-choropleth-classification-systems):
-
-* *equal*: In the **equal intervals** classification system, the entire range of values is divided equally into the desired number of intervals. 
-* *quantiles*: In the **quantiles** system, each class is of equal size - each class has the same number of values.
-* *k-means*: The **k-means clustering** system creates classes of values such that the sum of the squared distance from each value to the center of its respective class is minimized.
-* *continuous*: Equivalent to choosing equal intervals and increasing the number of classes to infinity. Would just return [min, max]
+```
+chroma.scale(['white', 'red']).domain([0, 100], 4).domain() // [0, 25, 50, 75, 100]
+```
 
 
 ## Complex color scales
 
 The following example creates the "hot" scale which goes from black to red to yellow to white (taken from [Flare Visualization Toolkit](https://github.com/prefuse/Flare/blob/master/flare/src/flare/util/palette/ColorPalette.as#L117)).
 
-	hot = new chroma.ColorScale({
-		colors: ['#000000','#ff0000','#ffff00','#ffffff'],
-		positions: [0,.25,.75,1],
-		mode: 'rgb'
-	})
-
-![hot scale](https://github.com/gka/chroma.js/raw/master/demo/hot.png)
+```javascript
+var hot = chroma.scale(
+                       ['#000000', '#ff0000', '#ffff00', '#ffffff'], // colors
+                       [0, .25, .75, 1]  // positions
+                      )
+                       .mode('rgb')
+```
