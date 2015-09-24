@@ -6,8 +6,8 @@ In short, with chroma.js you can convert colors between different color spaces:
 
 ```javascript
 chroma('#008000').lab() // [ 46.227, -51.698, 49.8968]
-chroma.hsl(120,.5,.7).hex() // "#8CD98C" 
-chroma.lab(.5,.7,-.4).hex() // "#D22FA5"
+chroma.hsl(120,50,70).hex() // "#8CD98C" 
+chroma.lab(50,70,-40).hex() // "#D22FA5"
 chroma('deepskyblue').hex() // "#00bfff"
 ```
 
