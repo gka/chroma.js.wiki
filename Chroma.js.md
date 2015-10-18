@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ **Chroma.js**
 
-Welcome to **chroma.js**, a tiny JavaScript library (8.5kB) for all kinds of color conversions and color scales.
+Welcome to **chroma.js**, a tiny JavaScript library (12kB) for all kinds of color conversions and color scales.
 
 In short, with chroma.js you can convert colors between different color spaces:
 
