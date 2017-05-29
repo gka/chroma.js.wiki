@@ -1,1 +1,1 @@
-Welcome to the chroma.js wiki!
+## the documentation now lives at [gka.github.io/chroma.js](https://gka.github.io/chroma.js)!
