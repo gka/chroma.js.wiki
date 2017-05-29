@@ -1,1 +1,1 @@
-## the documentation now lives at [gka.github.io/chroma.js](https://gka.github.io/chroma.js)!
+### the documentation now lives at [gka.github.io/chroma.js](https://gka.github.io/chroma.js)!
